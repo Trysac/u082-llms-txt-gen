@@ -16,8 +16,10 @@ generated.
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-llms-txt-gen
+pip install "git+https://github.com/Trysac/u082-llms-txt-gen"
 ```
 
 The import name is `llms_txt_gen`. The package requires Python 3.10 or newer.
